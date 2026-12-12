@@ -1,1 +1,1 @@
-{"componentId":"payments","componentName":"Payments","componentType":"category","componentVersion":2,"minimumDpcVersionCode":1400,"packages":["com.google.android.apps.walletnfcrel","com.transferwise.android"],"publishedAt":"2026-07-31T13:43:47Z","schemaVersion":2}
+{"componentId":"payments","componentName":"Payments","componentType":"category","componentVersion":3,"minimumDpcVersionCode":1400,"packages":["com.google.android.apps.walletnfcrel","com.transferwise.android","com.venmo"],"publishedAt":"2026-12-12T22:12:04Z","schemaVersion":2}
